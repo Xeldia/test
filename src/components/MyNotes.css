@@ -1,0 +1,108 @@
+.input-group {
+  display: flex;
+  gap: 12px;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.input-group input {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 0;
+}
+
+.input-group .btn {
+  margin-bottom: 0;
+  white-space: nowrap;
+}
+
+.table-caption {
+  padding: 12px 16px;
+  background: #1a1a1a;
+  border-bottom: 1px solid #2a2a2a;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+}
+
+.notes-container {
+  margin-top: 24px;
+}
+
+.no-notes,
+.loading,
+.error {
+  text-align: center;
+  padding: 50px 20px;
+  color: #666;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.error {
+  color: #f87171;
+}
+
+.loading {
+  color: #888;
+}
+
+/* Table styles */
+.notes-table-wrapper {
+  overflow-x: auto;
+  margin-top: 16px;
+  background: #0f0f0f;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+}
+
+.notes-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+}
+
+.notes-table th, .notes-table td {
+  padding: 12px 20px;
+  text-align: left;
+  border-bottom: 1px solid #2a2a2a;
+  font-size: 0.95rem;
+}
+
+.notes-table th {
+  background: #1a1a1a;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #3a3a3a;
+}
+
+.notes-table td {
+  color: #d0d0d0;
+  font-family: inherit;
+  background: #121212;
+}
+
+.notes-table tbody tr:hover {
+  background: #1a1a1a;
+}
+
+.notes-table tr:last-child td {
+  border-bottom: none;
+}
+
+.notes-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+@media (max-width: 480px) {
+  .input-group {
+    flex-direction: column;
+  }
+  
+  .input-group .btn {
+    width: 100%;
+  }
+}
